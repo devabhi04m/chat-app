@@ -1,0 +1,25 @@
+body {
+  margin: 0;
+  background-color: #f5f6f8;
+}
+
+.online-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+.online-dot.online {
+  background-color: #22c55e;
+}
+
+.online-dot.offline {
+  background-color: #9ca3af;
+}
+
+.message-bubble {
+  max-width: 70%;
+  border-radius: 1rem;
+  padding: 0.5rem 0.9rem;
+}
